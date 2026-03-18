@@ -35,7 +35,7 @@ namespace T2_Student
             this.label1.Name = "label1";
             this.label1.Size = new Size(244, 20);
             this.label1.TabIndex = 0;
-            this.label1.Text = "Конструкторы для класса \"Студент\"";
+            this.label1.Text = "Студент";
 
             this.btnCreateStudents.Location = new Point(15, 40);
             this.btnCreateStudents.Name = "btnCreateStudents";
